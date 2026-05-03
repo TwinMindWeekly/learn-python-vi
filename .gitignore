@@ -1,0 +1,33 @@
+# Obsidian workspace files
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/graph.json
+
+# OMC state (local harness state, not for repo)
+.omc/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (nếu code mẫu chạy thử)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.bak
+*.swp
